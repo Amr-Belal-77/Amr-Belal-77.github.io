@@ -9,6 +9,7 @@ interface ProjectCardProps {
 }
 
 const categoryStyles: Record<Project['category'], string> = {
+    'Desktop Software': 'bg-sky-100 text-sky-700',
     'Agentic AI': 'bg-violet-100 text-violet-700',
     'Generative AI': 'bg-fuchsia-100 text-fuchsia-700',
     'Applied AI & Robotics': 'bg-cyan-100 text-cyan-700',

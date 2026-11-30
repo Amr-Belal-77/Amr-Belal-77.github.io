@@ -1,4 +1,5 @@
 export type ProjectCategory =
+    | 'Desktop Software'
     | 'Agentic AI'
     | 'Generative AI'
     | 'Applied AI & Robotics'
@@ -35,6 +36,35 @@ export interface Project {
 }
 
 export const projectsData: Project[] = [
+    {
+        id: 'f1-race-forecast',
+        title: 'F1 Race Forecast',
+        description: 'Ranks Formula 1 drivers with XGBoost and tests forecasts against later races using walk-forward backtests. The Streamlit dashboard shows how starting-grid assumptions affect the rankings and presents the outputs as uncalibrated scores.',
+        techStack: ['Python', 'XGBoost', 'Streamlit'],
+        link: 'https://github.com/Amr-Belal-77/f1-race-forecast',
+        liveUrl: 'https://f1-race-forecast.streamlit.app/',
+        date: 'Nov 2026',
+        category: 'ML Engineering'
+    },
+    {
+        id: 'ai-limitclock',
+        title: 'AI LimitClock',
+        description: 'A Windows tray app that brings Codex, Claude, GitHub Copilot, and Google Antigravity usage into one view. It shows remaining quotas and reset times for connected accounts and can notify users when a session limit resets.',
+        techStack: ['Rust', 'TypeScript', 'Tauri'],
+        link: 'https://github.com/Amr-Belal-77/AI-LimitClock',
+        date: 'Sep 2026',
+        category: 'Desktop Software'
+    },
+    {
+        id: 'edu-center-manager',
+        title: 'Edu Center Manager',
+        projectType: 'Team project',
+        description: 'Contributed bulk bookings, teacher-specific pricing, and local-first storage with cloud sync to a web app for managing education center sessions, attendance, and finances.',
+        techStack: ['TypeScript', 'React', 'Supabase'],
+        link: 'https://github.com/Amr-Belal-77/edu-center-manager',
+        date: 'Aug 2026',
+        category: 'HCI & Web App'
+    },
     {
         id: 'sourcecraft-research',
         projectType: 'Multi-Agent Research Project',

@@ -6,6 +6,9 @@ import ProjectCard from '../components/ProjectCard';
 import ProjectModal from '../components/ProjectModal';
 
 const latestProjectOrder = [
+    'f1-race-forecast',
+    'ai-limitclock',
+    'edu-center-manager',
     'weekly-genai-linkedin-agent',
     'ish-intelligent-spherical-home',
     'raay',
